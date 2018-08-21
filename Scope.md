@@ -1,7 +1,7 @@
 The scope is divided into two major milestones.
 
 * Milestone-1: All read / immutable operations
-* Milestore-2: Mutable operations
+* Milestone-2: Mutable operations
 
 In high-level, the following objects (resources) will be represented in GraphQL : 
 - Block
