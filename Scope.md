@@ -21,13 +21,6 @@ Each graphQL object type will have different mutable / immutable operations.
 3. Logger implementation
 4. Unit Tests
 
-| Task # | Description    | Status |
-| -------|----------------|--------|
-| 1  | Connection Pool support      | Done    |
-| 2  | External Config file support | In Progress|
-| 3  | Logger implementation        | In Progress | 
-| 4  | Unit Tests                   |             |             
-
 ### GraphQL Read Api
 
 1. Admin / Block api
@@ -72,8 +65,6 @@ Each graphQL object type will have different mutable / immutable operations.
      * Deploy Contract
      * Call contract methods
       
-
-
 
 
 
