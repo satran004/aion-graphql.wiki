@@ -41,6 +41,7 @@ Each graphQL object type will have different mutable / immutable operations.
 3. Address
      * Get Balance of a given address
      * Get Balance of a given address at certain block number
+     * Get Transactions for a given address
      * Get Nonce of an account address at the latest block number
 
 4. Node
@@ -61,7 +62,7 @@ Each graphQL object type will have different mutable / immutable operations.
 
 3. Contract
      * Compile Contract from source
-     * Get contract at an address
+     * Get contract details at an address
      * Deploy Contract
      * Call contract methods
       
