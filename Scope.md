@@ -13,7 +13,7 @@ In high-level, the following objects (resources) will be represented in GraphQL 
 Each graphQL object type will have different mutable / immutable operations.
 
 
-## Milestone - 1
+## Milestone - 1 : Read Operations
 
 ### Common Tasks:
 1. Connection Pool for RPC connection to Aion Kernel
