@@ -1,7 +1,17 @@
-The release plan is divided into two major milestones.
+The scope is divided into two major milestones.
 
-* Milestone-1: All read operations
-* Milestore-2: Write operations
+* Milestone-1: All read / immutable operations
+* Milestore-2: Mutable operations
+
+In high-level, the following objects (resources) will be represented in GraphQL : 
+- Block
+- Transaction
+- Address / Account
+- Contract
+- Node
+
+Each graphQL object type will have different mutable / immutable operations.
+
 
 ## Milestone - 1
 
@@ -48,6 +58,7 @@ The release plan is divided into two major milestones.
 
 ## Milestone-2 : Mutable Operations
 
+### GraphQL Api
 1. Account
      * Account Create
      * Account Export
