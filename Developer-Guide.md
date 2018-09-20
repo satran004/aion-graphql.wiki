@@ -25,16 +25,26 @@ Some additional helper apis which use above apis:
 -----------------------------
 ## 1. Query 
 
-`query {`
+`query {` 
+
   `txnApi {`
+
     `transactions(limit: 5) {`
+
       `from`
+
       `to`
+
       `value`
+
       `txHash`
+
       `blockNumber`
+
     `}`
+
   `}`
+
 `}`
 
 ## 2. Mutation query
