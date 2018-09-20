@@ -24,29 +24,17 @@ Some additional helper apis which use above apis:
 ## How to write GraphQL Queries
 -----------------------------
 ## 1. Query 
-
-query listtxn {
-
-  txnApi { 
-
-    transactions(limit: 5) {
-
-      from
-
-      to
-
-      value
-
-      txHash
-
-      blockNumber
-
-    }
-
-  }
-
-}
-
+query listtxn {  
+  txnApi {  
+    transactions(limit: 5) {  
+      from  
+      to  
+      value  
+      txHash  
+      blockNumber  
+    }  
+  }  
+}  
 ## 2. Mutation query
 ## 3. Subscription 
 
