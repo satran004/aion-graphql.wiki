@@ -1,9 +1,10 @@
 ## Build From Source
 
 Tested On: Ubuntu 16.04 LTS / Mac OS 10.13.6 
+
 Java: JDK 10.x
 
-Compile:
+### Compile:
 
 $> ./gradlew clean build
 
