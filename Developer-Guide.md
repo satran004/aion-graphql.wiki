@@ -25,28 +25,28 @@ Some additional helper apis which use above apis:
 -----------------------------
 ## 1. Query 
 
-query {
-  txnApi {
-    transactions(limit: 5) {
-      from
-      to
-      value
-      txHash
-      blockNumber
-    }
-  }
-}
+`query {`
+  `txnApi {`
+    `transactions(limit: 5) {`
+      `from`
+      `to`
+      `value`
+      `txHash`
+      `blockNumber`
+    `}`
+  `}`
+`}`
 
 ## 2. Mutation query
-mutation {
-  walletApi {
-    unlockAccount(
-        address: "a0c0cc973a306d31320fe72cad62afaa799d076bbd492ca4d5d5d941adfa12a9"
-        passphrase: "xxxx"
-        duration: 360
-    ) 
-  }
-}
+`mutation {`
+  `walletApi {`
+    `unlockAccount(`
+        `address: "a0c0cc973a306d31320fe72cad62afaa799d076bbd492ca4d5d5d941adfa12a9"`
+        `passphrase: "xxxx"`
+        `duration: 360`
+    `) `
+  `}`
+`}`
 ## 3. Subscription 
 subscription {
     registerEvent(
