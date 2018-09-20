@@ -1,4 +1,4 @@
-`# Overview
+# Overview
 Aion GraphQL project provides a GraphQL api layer for Aion blockchain. It is using Aion Java api internally.
 
 The GraphQL apis are categorized into three categories
