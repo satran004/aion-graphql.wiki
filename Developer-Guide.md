@@ -1,4 +1,4 @@
-# Overview
+`# Overview
 Aion GraphQL project provides a GraphQL api layer for Aion blockchain. It is using Aion Java api internally.
 
 The GraphQL apis are categorized into three categories
@@ -24,19 +24,32 @@ Some additional helper apis which use above apis:
 ## How to write GraphQL Queries
 -----------------------------
 ## 1. Query 
-> query listtxn {  
->   txnApi {  
->     transactions(limit: 5) {  
->       from  
->       to  
->       value  
->       txHash  
->       blockNumber  
->     }  
->   }  
-> }  
+ query listtxn {  
+   txnApi {  
+     transactions(limit: 5) {  
+       from  
+       to  
+       value  
+      txHash  
+       blockNumber  
+     }  
+   }  
+ }  
 ## 2. Mutation query
+
+mutation unlock {  
+  walletApi {  
+    unlockAccount(accountAddress: "0x...", passphrase: "", duration: 360)  
+  }  
+}  
 ## 3. Subscription 
 
-## Sample Queries
+subscription {  
+  registerEvents(
+     contractAddres: "0x..."
+     events: [...]
+     ...
+  }
+}  
+
 
