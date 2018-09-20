@@ -52,4 +52,4 @@ subscription {
   }
 }  
 
-
+For detail api, visit this [link](https://satran004.github.io/aion-graphql-docs/).
